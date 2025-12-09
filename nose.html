@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma - Descubrí el verdadero aroma del café artesanal</title>
+    <meta name="description" content="Café de especialidad, hecho con pasión. Menú artesanal y reservas online.">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- CSS Personalizado -->
+    <link rel="stylesheet" href=".//nose.css">
+    
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- Header y Navegación -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+            <div class="container">
+                <a class="navbar-brand" href="#inicio">
+                    <i class="bi bi-cup-hot-fill text-brown-dark me-2"></i>
+                    <span class="fw-bold fs-4">Café Aroma</span>
+                </a>
+                
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#menu">Menú</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#reservas">Reservas</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#galeria">Galería</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Sección Hero / Inicio -->
+    <main>
+        <section id="inicio" class="hero-section">
+            <div class="hero-overlay d-flex align-items-center">
+                <div class="container">
+                    <div class="row justify-content-center text-center">
+                        <div class="col-lg-8">
+                            <h1 class="display-4 fw-bold mb-4">Descubrí el verdadero aroma del café artesanal</h1>
+                            <p class="lead mb-4">Café de especialidad, hecho con pasión</p>
+                            <p class="mb-5">En Café Aroma, cada taza es una experiencia única. Trabajamos con granos seleccionados y tostado propio para ofrecerte la mejor calidad.</p>
+                            <a href="#reservas" class="btn btn-primary btn-lg px-5 py-3">Reservar ahora</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Productos Destacados -->
+        <section id="destacados" class="py-5">
+    <div class="container">
+        <div class="row mb-5 text-center">
+            <div class="col">
+                <h2 class="display-5 fw-bold mb-3">Nuestros Productos Destacados</h2>
+                <p class="lead text-muted">Seleccionados especialmente para vos</p>
+            </div>
+        </div>
+        
+        <div class="row g-4">
+            <!-- Tarjeta 1 - Espresso Intenso -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-img-top-container" style="height: 200px; overflow: hidden;">
+                        <img src="./expreso.jpg" 
+                             alt="Espresso Intenso"
+                             class="card-img-top h-100 w-100"
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body text-center d-flex flex-column">
+                        <h3 class="card-title fw-bold mb-3">Espresso Intenso</h3>
+                        <p class="card-text mb-4 flex-grow-1">Sabor fuerte y equilibrado, con notas de chocolate y nuez. Perfecto para empezar el día con energía.</p>
+                        <div class="h4 fw-bold text-brown-toasted mb-4">₲45.000</div>
+                        <button class="btn btn-outline-primary w-100 btn-add-cart mt-auto" data-product="Espresso Intenso">Agregar al pedido</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tarjeta 2 - Capuccino Clásico -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-img-top-container" style="height: 200px; overflow: hidden;">
+                        <img src="./capuccino.webp" 
+                             alt="Capuccino Clásico"
+                             class="card-img-top h-100 w-100"
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body text-center d-flex flex-column">
+                        <h3 class="card-title fw-bold mb-3">Capuccino Clásico</h3>
+                        <p class="card-text mb-4 flex-grow-1">Cremoso, suave y aromático, con la proporción perfecta de espresso, leche y espuma.</p>
+                        <div class="h4 fw-bold text-brown-toasted mb-4">₲55.000</div>
+                        <button class="btn btn-outline-primary w-100 btn-add-cart mt-auto" data-product="Capuccino Clásico">Agregar al pedido</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Tarjeta 3 - Latte Vainilla -->
+            <div class="col-md-4">
+                <div class="card h-100 shadow-sm border-0">
+                    <div class="card-img-top-container" style="height: 200px; overflow: hidden;">
+                        <img src="./13_Vanilla_latte.jpg" 
+                             alt="Latte Vainilla"
+                             class="card-img-top h-100 w-100"
+                             style="object-fit: cover;">
+                    </div>
+                    <div class="card-body text-center d-flex flex-column">
+                        <h3 class="card-title fw-bold mb-3">Latte Vainilla</h3>
+                        <p class="card-text mb-4 flex-grow-1">Dulce toque de vainilla natural combinado con nuestro espresso premium y leche vaporizada.</p>
+                        <div class="h4 fw-bold text-brown-toasted mb-4">₲60.000</div>
+                        <button class="btn btn-outline-primary w-100 btn-add-cart mt-auto" data-product="Latte Vainilla">Agregar al pedido</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Sección Menú -->
+        <section id="menu" class="py-5 bg-cream">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col">
+                        <h2 class="display-5 fw-bold mb-3">Nuestro Menú</h2>
+                        <p class="lead text-muted">Una selección de sabores únicos</p>
+                    </div>
+                </div>
+                
+                <!-- Pestañas del menú -->
+                <div class="row mb-4">
+                    <div class="col">
+                        <ul class="nav nav-tabs justify-content-center" id="menuTabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="cafes-tab" data-bs-toggle="tab" data-bs-target="#cafes" type="button">Cafés</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="postres-tab" data-bs-toggle="tab" data-bs-target="#postres" type="button">Postres</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="bebidas-tab" data-bs-toggle="tab" data-bs-target="#bebidas" type="button">Bebidas Especiales</button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- Contenido de las pestañas -->
+                <div class="row">
+                    <div class="col">
+                        <div class="tab-content" id="menuTabsContent">
+                            <!-- Tab Cafés -->
+                            <div class="tab-pane fade show active" id="cafes" role="tabpanel">
+                                <div class="list-group">
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Café Espresso</h5>
+                                                <p class="mb-1">Intenso y aromático, preparado con granos 100% arábica.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲45.000</span>
+                                        </div>
+                                    </div>
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Americano</h5>
+                                                <p class="mb-1">Espresso diluido con agua caliente para un sabor suave y prolongado.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲48.000</span>
+                                        </div>
+                                    </div>
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Macchiato</h5>
+                                                <p class="mb-1">Espresso "manchado" con una pequeña cantidad de leche espumada.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲50.000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Tab Postres -->
+                            <div class="tab-pane fade" id="postres" role="tabpanel">
+                                <div class="list-group">
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Torta de Chocolate</h5>
+                                                <p class="mb-1">Exquisita torta con capas de bizcocho de chocolate y crema.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲75.000</span>
+                                        </div>
+                                    </div>
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Cheesecake de Frutos Rojos</h5>
+                                                <p class="mb-1">Base crujiente y cremosa con salsa de frutos del bosque.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲80.000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Tab Bebidas -->
+                            <div class="tab-pane fade" id="bebidas" role="tabpanel">
+                                <div class="list-group">
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Té Verde Matcha</h5>
+                                                <p class="mb-1">Té verde japonés en polvo, batido con agua caliente.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲55.000</span>
+                                        </div>
+                                    </div>
+                                    <div class="list-group-item border-0 py-3">
+                                        <div class="d-flex w-100 justify-content-between">
+                                            <div>
+                                                <h5 class="mb-1">Chocolate Caliente Artesanal</h5>
+                                                <p class="mb-1">Preparado con chocolate belga y leche entera.</p>
+                                            </div>
+                                            <span class="h5 fw-bold text-brown-toasted">₲60.000</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Reservas -->
+        <section id="reservas" class="py-5">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col">
+                        <h2 class="display-5 fw-bold mb-3">Reserva tu Mesa</h2>
+                        <p class="lead text-muted">Disfrutá de una experiencia única en Café Aroma</p>
+                    </div>
+                </div>
+                
+                <div class="row mb-5">
+                    <div class="col-md-6 mb-4 mb-md-0">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title fw-bold mb-4"><i class="bi bi-clock me-2"></i>Nuestros Horarios</h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2"><i class="bi bi-check-circle-fill text-success me-2"></i>Lunes a Viernes: 8:00 – 20:00</li>
+                                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Sábados y Domingos: 9:00 – 22:00</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title fw-bold mb-4"><i class="bi bi-info-circle me-2"></i>Instrucciones para reservar</h3>
+                                <p class="card-text">Elegí fecha, hora y cantidad de personas. Te enviaremos una confirmación por email.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Formulario de Reservas -->
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <form id="reservationForm" class="card border-0 shadow-sm p-4">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label fw-bold">Nombre completo</label>
+                                    <input type="text" class="form-control" id="name" required>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label fw-bold">Email</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="date" class="form-label fw-bold">Fecha</label>
+                                    <input type="date" class="form-control" id="date" required>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="time" class="form-label fw-bold">Hora</label>
+                                    <select class="form-select" id="time" required>
+                                        <option selected disabled>Seleccionar hora</option>
+                                        <option value="10:00">10:00</option>
+                                        <option value="12:00">12:00</option>
+                                        <option value="14:00">14:00</option>
+                                        <option value="16:00">16:00</option>
+                                        <option value="18:00">18:00</option>
+                                        <option value="20:00">20:00</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="people" class="form-label fw-bold">Personas</label>
+                                    <select class="form-select" id="people" required>
+                                        <option selected disabled>Cantidad</option>
+                                        <option value="1">1 persona</option>
+                                        <option value="2">2 personas</option>
+                                        <option value="3">3 personas</option>
+                                        <option value="4">4 personas</option>
+                                        <option value="5+">5+ personas</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-primary btn-lg w-100 py-3">Confirmar Reserva</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Galería -->
+        <section id="galeria" class="py-5 bg-cream">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col">
+                        <h2 class="display-5 fw-bold mb-3">Galería</h2>
+                        <p class="lead text-muted">Conocé nuestro espacio y productos</p>
+                    </div>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-shop display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">Nuestro Local</h5>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-cup display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">Granos Seleccionados</h5>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-people display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">Ambiente Acogedor</h5>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 col-sm-6">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-mortarboard display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">Preparación Artesanal</h5>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto -->
+        <section id="contacto" class="py-5">
+            <div class="container">
+                <div class="row mb-5 text-center">
+                    <div class="col">
+                        <h2 class="display-5 fw-bold mb-3">Contacto</h2>
+                        <p class="lead text-muted">Visitános o contactanos</p>
+                    </div>
+                </div>
+                
+                <div class="row mb-5">
+                    <div class="col-md-4 mb-4">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-geo-alt display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">Dirección</h5>
+                                <p class="card-text">Av. del Café 1234, Asunción</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4 mb-4">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-telephone display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">WhatsApp</h5>
+                                <p class="card-text">(+595) 987-654-321</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4 mb-4">
+                        <div class="card border-0 shadow-sm h-100 text-center py-4">
+                            <div class="card-body">
+                                <i class="bi bi-envelope display-4 text-brown-toasted mb-3"></i>
+                                <h5 class="card-title fw-bold">Email</h5>
+                                <p class="card-text">info@cafearoma.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Mapa -->
+                <div class="row">
+    <div class="col">
+        <div class="card border-0 shadow-sm overflow-hidden">
+            <div class="card-body p-0">
+                <div class="p-4 text-center">
+                    <h5 class="fw-bold mb-2"><i class="bi bi-geo-alt-fill me-2 text-brown-toasted"></i>Mapa de ubicación de Café Aroma</h5>
+                    <p class="text-muted mb-0">Av. del Café 1234, Asunción</p>
+                </div>
+                <!-- Mapa de Google Maps -->
+                <div class="map-container" style="height: 400px; width: 100%;">
+                    <iframe 
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115425.50759476428!2d-57.681779929261836!3d-25.302621154473744!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x945da8076e69dbf5%3A0xaceb7a46bf1936c9!2zQXN1bmNpw7Nu!5e0!3m2!1ses-419!2spy!4v1765318315907!5m2!1ses-419!2spy" 
+                        width="100%" 
+                        height="100%" 
+                        style="border:0;" 
+                        allowfullscreen="" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Ubicación de Café Aroma">
+                    </iframe>
+                </div>
+                <div class="p-3 bg-light text-center">
+                    <small class="text-muted">
+                        <i class="bi bi-info-circle me-1"></i>
+                        Hacé clic en el mapa para ver indicaciones en Google Maps
+                    </small>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brown-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h3 class="fw-bold mb-3"><i class="bi bi-cup-hot-fill me-2"></i>Café Aroma</h3>
+                    <p>Café de especialidad, hecho con pasión.</p>
+                </div>
+                
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-3">Enlaces Rápidos</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#inicio" class="text-light text-decoration-none">Inicio</a></li>
+                        <li><a href="#menu" class="text-light text-decoration-none">Menú</a></li>
+                        <li><a href="#reservas" class="text-light text-decoration-none">Reservas</a></li>
+                        <li><a href="#galeria" class="text-light text-decoration-none">Galería</a></li>
+                        <li><a href="#contacto" class="text-light text-decoration-none">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Seguinos</h5>
+                    <div class="d-flex gap-3">
+                        <a href="#" class="text-white fs-4"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white fs-4"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-5" style="border-color: rgba(255,255,255,0.1);">
+            
+            <div class="row">
+                <div class="col text-center">
+                    <p class="mb-0">&copy; 2023 Café Aroma. Giovanni Dominguez.</p>
+                    <p class="text-light">Actividad de aprendizaje - Fases del Diseño Web</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Confirmación -->
+    <div class="modal fade" id="confirmationModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-bold"><i class="bi bi-check-circle-fill text-success me-2"></i>¡Reserva confirmada!</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="modalMessage">Tu reserva ha sido confirmada. Te esperamos en Café Aroma.</p>
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Aceptar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap JS Bundle con Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- JavaScript Personalizado -->
+    <script src="./nose.js"></script>
+</body>
+</html>

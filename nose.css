@@ -1,0 +1,219 @@
+/* Variables CSS personalizadas basadas en el Style Tile */
+:root {
+    --brown-dark: #4E342E;
+    --beige-light: #D7CCC8;
+    --cream: #FFF3E0;
+    --brown-toasted: #8B4513;
+    --white: #FFFFFF;
+    --black: #333333;
+}
+
+/* Estilos generales */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--black);
+    padding-top: 76px; /* Para compensar navbar fija */
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand, .btn, .lead {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Clases de utilidad para colores */
+.bg-brown-dark { background-color: var(--brown-dark) !important; }
+.bg-beige-light { background-color: var(--beige-light) !important; }
+.bg-cream { background-color: var(--cream) !important; }
+.bg-brown-toasted { background-color: var(--brown-toasted) !important; }
+
+.text-brown-dark { color: var(--brown-dark) !important; }
+.text-beige-light { color: var(--beige-light) !important; }
+.text-cream { color: var(--cream) !important; }
+.text-brown-toasted { color: var(--brown-toasted) !important; }
+
+/* Botón personalizado */
+.btn-primary {
+    background-color: var(--brown-toasted) !important;
+    border-color: var(--brown-toasted) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--brown-dark) !important;
+    border-color: var(--brown-dark) !important;
+}
+
+.btn-outline-primary {
+    color: var(--brown-toasted) !important;
+    border-color: var(--brown-toasted) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--brown-toasted) !important;
+    border-color: var(--brown-toasted) !important;
+    color: var(--white) !important;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(rgba(78, 52, 46, 0.8), rgba(78, 52, 46, 0.9)), 
+                url('https://images.unsplash.com/photo-1498804103079-a6351b050096?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    min-height: 80vh;
+}
+
+.hero-overlay {
+    background-color: rgba(0, 0, 0, 0.3);
+    min-height: 80vh;
+}
+
+/* Navbar */
+.nav-link {
+    color: var(--brown-dark) !important;
+    font-weight: 500;
+    margin: 0 5px;
+    border-radius: 5px;
+}
+
+.nav-link:hover, .nav-link.active {
+    background-color: var(--brown-toasted) !important;
+    color: var(--white) !important;
+}
+
+/* Cards */
+.card-img-top-container {
+    position: relative;
+    background-color: var(--beige-light);
+}
+
+.card-img-top {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Asegurar que las cards mantengan altura consistente */
+.card {
+    display: flex;
+    flex-direction: column;
+}
+
+.card-body {
+    flex: 1;
+}
+
+/* Mejorar la apariencia de las imágenes en las cards */
+.card-img-top {
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+/* Clase para imágenes responsivas */
+.img-coffee {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Para las tarjetas pequeñas en galería y contacto */
+.card .bi {
+    transition: transform 0.3s ease;
+}
+
+.card:hover .bi {
+    transform: scale(1.1);
+}
+
+/* Tabs del menú */
+.nav-tabs .nav-link {
+    color: var(--brown-dark);
+    border: none;
+}
+
+.nav-tabs .nav-link.active {
+    background-color: var(--brown-toasted);
+    color: var(--white);
+    border: none;
+}
+
+.nav-tabs .nav-link:hover:not(.active) {
+    background-color: var(--beige-light);
+}
+
+/* List group personalizado */
+.list-group-item {
+    background-color: transparent;
+}
+
+/* Formulario */
+.form-control:focus, .form-select:focus {
+    border-color: var(--brown-toasted);
+    box-shadow: 0 0 0 0.25rem rgba(139, 69, 19, 0.25);
+}
+
+.map-container {
+    border-radius: 0 0 12px 12px;
+    overflow: hidden;
+}
+
+.map-container iframe {
+    display: block;
+}
+
+/* Responsive para el mapa */
+@media (max-width: 768px) {
+    .map-container {
+        height: 300px !important;
+    }
+}
+
+@media (max-width: 576px) {
+    .map-container {
+        height: 250px !important;
+    }
+}
+/* Footer */
+footer a:hover {
+    color: var(--beige-light) !important;
+    text-decoration: underline !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding-top: 66px;
+    }
+    
+    .hero-section {
+        min-height: 70vh;
+    }
+    
+    .hero-overlay {
+        min-height: 70vh;
+    }
+    
+    .display-4 {
+        font-size: 2.5rem;
+    }
+    
+    .lead {
+        font-size: 1.1rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .display-4 {
+        font-size: 2rem;
+    }
+    
+    .display-5 {
+        font-size: 1.8rem;
+    }
+    
+    .btn-lg {
+        padding: 0.75rem 1.5rem;
+        font-size: 1.1rem;
+    }
+}
